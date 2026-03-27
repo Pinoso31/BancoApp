@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/BancoApp.iml" filepath="$PROJECT_DIR$/BancoApp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BancoApp1.iml" filepath="$PROJECT_DIR$/BancoApp1.iml" />
     </modules>
   </component>
 </project>
